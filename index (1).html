@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>Olly｜個人官網</title>
+<meta name="claude:search" content="Olly 的個人官網，分成關於我、興趣、精選清單、生活片刻、小問答與聯絡方式等段落。主題是看電影與聽音樂，採專業的深藍色企業官網風格，支援手機與深色模式。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1b2135;--muted:#5d667d;--primary:#1f3a8a;--accent:#e8912d;--line:#e2e6f0;--hero1:#16275f;--hero2:#2b4bb0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1424;--card:#192037;--text:#eef1fa;--muted:#a3adc6;--primary:#8fa8ff;--accent:#f2a54a;--line:#2a3350;--hero1:#0b1330;--hero2:#1d3487;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1424;--card:#192037;--text:#eef1fa;--muted:#a3adc6;--primary:#8fa8ff;--accent:#f2a54a;--line:#2a3350;--hero1:#0b1330;--hero2:#1d3487;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.85}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:21}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.25rem;color:var(--primary);text-decoration:none;letter-spacing:.5px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--primary)}
+.btn{display:inline-block;background:var(--accent);color:#1b1b1b;font-weight:700;padding:11px 24px;border-radius:999px;text-decoration:none;border:2px solid var(--accent)}
+.btn.ghost{background:transparent;color:#fff;border-color:#ffffff88}
+nav .btn{padding:8px 18px;color:#1b1b1b}
+.burger{display:none;background:none;border:0;font-size:26px;color:var(--text);cursor:pointer}
+@media(max-width:760px){
+.burger{display:block}
+nav{position:absolute;left:0;right:0;top:64px;background:var(--card);border-bottom:1px solid var(--line);display:none}
+nav.open{display:block}
+nav ul{flex-direction:column;align-items:flex-start;gap:0;padding:8px 20px 16px}
+nav li{width:100%;padding:10px 0;border-bottom:1px solid var(--line)}
+}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:84px 0 72px}
+.eyebrow{color:#ffd9a3;letter-spacing:3px;font-size:13px;font-weight:700}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.3;margin:10px 0 16px}
+.hero p{max-width:560px;color:#dbe3ff;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+.chip{background:#ffffff1f;border:1px solid #ffffff44;padding:6px 16px;border-radius:999px;font-size:14px}
+.hero .btn{margin:0 10px 10px 0}
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-tag{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:3px}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:6px 0 14px;color:var(--primary);line-height:1.4}
+.lead{color:var(--muted);max-width:680px;margin:0 0 32px}
+blockquote{margin:0 0 24px;padding:6px 0 6px 18px;border-left:4px solid var(--accent);font-size:1.2rem;font-weight:700}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:start}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.facts{display:grid;gap:10px}
+.fact{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;justify-content:space-between;gap:12px}
+.fact span{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+section.alt .card{background:var(--bg)}
+.card .ic{font-size:38px}
+.card h3{margin:8px 0 6px;font-size:1.3rem;color:var(--primary)}
+.card p{color:var(--muted);margin:0 0 10px}
+.card ul{margin:0;padding-left:20px;color:var(--text)}
+/* table */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--primary);color:#fff;font-weight:700}
+:root[data-theme="dark"] th{color:#0f1424}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) th{color:#0f1424}}
+td:first-child{font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.hint{color:var(--muted);font-size:13px;margin:8px 0 0}
+/* slider */
+.slider{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.slide{flex:0 0 min(78%,300px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ph{height:150px;display:flex;align-items:center;justify-content:center;font-size:44px;color:#fff}
+.slide div.t{padding:16px 18px}
+.slide h3{margin:0 0 4px;font-size:1.05rem}
+.slide p{margin:0;color:var(--muted);font-size:14px}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"＋";color:var(--accent)}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 16px;color:var(--muted)}
+/* cta */
+.cta{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center;border-radius:24px;padding:56px 24px}
+.cta h2{color:#fff}
+.cta p{color:#dbe3ff;max-width:520px;margin:0 auto 24px}
+.steps{list-style:none;padding:0;margin:0 auto 28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.steps li{background:#ffffff1f;border-radius:999px;padding:6px 16px;font-size:14px}
+footer{padding:36px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+footer b{color:var(--text)}
+.top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1b1b1b;text-decoration:none;display:flex;align-items:center;justify-content:center;font-weight:800;box-shadow:0 4px 14px #0003}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top">OLLY</a>
+<button class="burger" id="bg" aria-label="選單">☰</button>
+<nav id="nv"><ul>
+<li><a href="#about">關於我</a></li>
+<li><a href="#interests">興趣</a></li>
+<li><a href="#favorites">精選清單</a></li>
+<li><a href="#moments">生活片刻</a></li>
+<li><a href="#faq">小問答</a></li>
+<li><a class="btn" href="#contact">聯絡我</a></li>
+</ul></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">PERSONAL WEBSITE</div>
+<h1>嗨，我是 Olly<br>用電影與音樂記錄生活</h1>
+<p>歡迎來到我的個人官網。這裡整理了我的自我介紹、興趣與喜歡的作品，也歡迎你和我聊聊。</p>
+<div class="chips"><span class="chip">🎬 看電影</span><span class="chip">🎵 聽音樂</span></div>
+<a class="btn" href="#contact">與我聯絡</a><a class="btn ghost" href="#about">認識我</a>
+</div></div>
+
+<section id="about"><div class="wrap two rv">
+<div>
+<div class="sec-tag">ABOUT</div>
+<h2>關於 Olly</h2>
+<blockquote>【請填入一句代表你的話】</blockquote>
+<p>【請填入自我介紹：你是誰、目前在做什麼，以及你想讓訪客記住的一件事。】</p>
+<p>我喜歡透過電影與音樂感受不同的故事與情緒，也想在這裡把這些喜歡分享出來。</p>
+</div>
+<div class="facts">
+<div class="fact"><span>名字</span><b>Olly</b></div>
+<div class="fact"><span>居住地</span><b>【城市】</b></div>
+<div class="fact"><span>職業</span><b>【職稱或身分】</b></div>
+<div class="fact"><span>語言</span><b>【例如：中文、English】</b></div>
+</div>
+</div></section>
+
+<section id="interests" class="alt"><div class="wrap rv">
+<div class="sec-tag">INTERESTS</div>
+<h2>我的兩大興趣</h2>
+<p class="lead">電影讓我走進別人的世界，音樂陪我度過每一天。</p>
+<div class="cards">
+<div class="card"><div class="ic">🎬</div><h3>看電影</h3><p>喜歡在螢幕前沉浸於不同的故事裡。</p>
+<ul><li>偏好類型：【請填入】</li><li>最近看的：【請填入】</li><li>最愛導演：【請填入】</li></ul></div>
+<div class="card"><div class="ic">🎵</div><h3>聽音樂</h3><p>音樂是我日常不可或缺的陪伴。</p>
+<ul><li>偏好風格：【請填入】</li><li>最近單曲循環：【請填入】</li><li>最愛歌手：【請填入】</li></ul></div>
+</div>
+<h2 style="margin-top:48px">電影 vs. 音樂，我怎麼享受？</h2>
+<div class="scroll"><table>
+<tr><th>比較項目</th><th>🎬 電影</th><th>🎵 音樂</th></tr>
+<tr><td>什麼時候享受</td><td>【例如：週末晚上】</td><td>【例如：通勤、工作時】</td></tr>
+<tr><td>帶給我的感受</td><td>【請填入】</td><td>【請填入】</td></tr>
+<tr><td>新手推薦</td><td>【請填入一部】</td><td>【請填入一首】</td></tr>
+</table></div>
+<p class="hint">← 手機可左右滑動查看完整表格 →</p>
+</div></section>
+
+<section id="favorites"><div class="wrap rv">
+<div class="sec-tag">FAVORITES</div>
+<h2>精選清單</h2>
+<p class="lead">左右滑動，看看我最近喜歡的作品。標題與說明都可以自行替換。</p>
+<div class="slider">
+<div class="slide"><div class="ph" style="background:linear-gradient(135deg,#3b5bdb,#1c2f7a)">🎬</div><div class="t"><h3>電影 1</h3><p>【為什麼推薦這部】</p></div></div>
+<div class="slide"><div class="ph" style="background:linear-gradient(135deg,#7048e8,#3b2a8c)">🎬</div><div class="t"><h3>電影 2</h3><p>【為什麼推薦這部】</p></div></div>
+<div class="slide"><div class="ph" style="background:linear-gradient(135deg,#d9480f,#8a2d08)">🎵</div><div class="t"><h3>歌曲 1</h3><p>【這首歌的故事】</p></div></div>
+<div class="slide"><div class="ph" style="background:linear-gradient(135deg,#0b7285,#073f4b)">🎵</div><div class="t"><h3>歌曲 2</h3><p>【這首歌的故事】</p></div></div>
+<div class="slide"><div class="ph" style="background:linear-gradient(135deg,#e8912d,#a35a0b)">🎧</div><div class="t"><h3>專輯 / 歌單</h3><p>【最近常聽的歌單】</p></div></div>
+</div>
+</div></section>
+
+<section id="moments" class="alt"><div class="wrap rv">
+<div class="sec-tag">MOMENTS</div>
+<h2>生活片刻</h2>
+<p class="lead">之後可以把照片放在這裡，例如電影票根、演唱會或日常的小片段。</p>
+<div class="cards">
+<div class="card"><div class="ic">🎟️</div><h3>影展與電影院</h3><p>【放一張照片或一段回憶】</p></div>
+<div class="card"><div class="ic">🎤</div><h3>音樂現場</h3><p>【放一張照片或一段回憶】</p></div>
+<div class="card"><div class="ic">🏠</div><h3>日常角落</h3><p>【放一張照片或一段回憶】</p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap rv">
+<div class="sec-tag">Q&amp;A</div>
+<h2>關於 Olly 的小問答</h2>
+<p class="lead">點開問題就能看到回答，答案請依自己的想法填寫。</p>
+<details><summary>Q1：最推薦新朋友先看哪一部電影？</summary><p>【請填入你的回答】</p></details>
+<details><summary>Q2：工作或讀書時，會聽什麼樣的音樂？</summary><p>【請填入你的回答】</p></details>
+<details><summary>Q3：是怎麼開始喜歡電影與音樂的？</summary><p>【請填入你的回答】</p></details>
+<details><summary>Q4：想和哪一類朋友交流？</summary><p>【請填入你的回答】</p></details>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap rv">
+<div class="cta">
+<div class="sec-tag">CONTACT</div>
+<h2>想聊電影或音樂嗎？歡迎聯絡我</h2>
+<p>不論是推薦片單、分享歌單，或只是打聲招呼，我都很樂意收到你的訊息。</p>
+<ul class="steps"><li>① 寄信或私訊</li><li>② 簡單自我介紹</li><li>③ 一起聊聊喜歡的作品</li></ul>
+<a class="btn" href="mailto:you@example.com">寄信給我</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><b>Olly 個人官網</b>｜Email：you@example.com｜社群：【請填入連結】</p>
+<p>© 2026 Olly. All rights reserved.</p>
+</div></footer>
+<a class="top" href="#top" aria-label="回到頂端">↑</a>
+
+<script>
+document.documentElement.classList.add('js');
+var bg=document.getElementById('bg'),nv=document.getElementById('nv');
+bg.addEventListener('click',function(){nv.classList.toggle('open')});
+nv.addEventListener('click',function(e){if(e.target.tagName==='A')nv.classList.remove('open')});
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});
+}else{els.forEach(function(e){e.classList.add('in')})}
+</script>
+</body>
+</html>
