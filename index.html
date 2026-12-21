@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>Olly｜個人介紹</title>
+<meta name="claude:search" content="個人介紹網站範本，Olly 的個人網站，包含自我介紹、興趣與嗜好（看電影、聽音樂）、聯絡方式三個區塊。簡潔的單頁設計，支援淺色與深色模式，也可稱為個人官網或自我介紹頁。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--text:#2a2622;--muted:#6f675e;--accent:#d9622b;--line:#e8e1d6;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1917;--card:#26231f;--text:#f1ece4;--muted:#a79f94;--accent:#f08a54;--line:#3a352f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1917;--card:#26231f;--text:#f1ece4;--muted:#a79f94;--accent:#f08a54;--line:#3a352f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.8}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:20px;justify-content:center;padding:12px;z-index:5}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--accent)}
+main{max-width:760px;margin:0 auto;padding:0 20px 60px}
+.hero{text-align:center;padding:64px 0 40px}
+.avatar{width:112px;height:112px;border-radius:50%;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:44px;margin-bottom:16px}
+h1{margin:0;font-size:2rem}
+.tag{color:var(--muted);margin:6px 0 0}
+section{padding:32px 0}
+h2{font-size:1.4rem;margin:0 0 16px;padding-left:12px;border-left:4px solid var(--accent)}
+p{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card .emoji{font-size:28px}
+.card h3{margin:6px 0 4px;font-size:1.05rem}
+.card p{color:var(--muted);font-size:14.5px;margin:0}
+.facts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.facts b{color:var(--accent);margin-right:6px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 20px;border-radius:999px;text-decoration:none;margin:4px 6px 4px 0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 0}
+</style>
+</head>
+<body>
+<nav><a href="#about">關於我</a><a href="#interests">興趣嗜好</a><a href="#contact">聯絡我</a></nav>
+<main>
+<header class="hero">
+<div class="avatar">O</div>
+<h1>Olly</h1>
+<p class="tag">愛看電影、愛聽音樂的 Olly</p>
+</header>
+
+<section id="about">
+<h2>關於我</h2>
+<p>嗨，我是 Olly。歡迎來到我的小天地，這裡分享我喜歡的電影與音樂。</p>
+<ul class="facts">
+<li><b>📍</b>居住地：台北</li>
+<li><b>💼</b>職業：你的職稱</li>
+<li><b>🎂</b>生日：月／日</li>
+<li><b>🗣️</b>語言：中文、English</li>
+</ul>
+</section>
+
+<section id="interests">
+<h2>興趣與嗜好</h2>
+<div class="grid">
+<div class="card"><div class="emoji">🎬</div><h3>看電影</h3><p>喜歡在螢幕前沉浸於不同的故事裡。</p></div>
+<div class="card"><div class="emoji">🎵</div><h3>聽音樂</h3><p>音樂是我日常不可或缺的陪伴。</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>聯絡我</h2>
+<p>歡迎交流，也歡迎一起分享有趣的事。</p>
+<a class="btn" href="mailto:you@example.com">寄信給我</a>
+<a class="btn" href="#about">回到頂端</a>
+</section>
+<footer>© 2026 Olly</footer>
+</main>
+</body>
+</html>
